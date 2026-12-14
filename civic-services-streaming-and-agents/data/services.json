@@ -1,0 +1,20 @@
+{
+  "directory": {
+    "id": "demo:directory",
+    "title": "Example Civic Services directory",
+    "summary": "The licensing desk answers questions about business registration. The land-use desk checks whether a proposed home activity fits a parcel's zoning. This is a fictional directory, not a government record.",
+    "required_fields": []
+  },
+  "business_licensing": {
+    "id": "demo:business-licensing",
+    "title": "Example home-business licensing desk",
+    "summary": "Use the fictional licensing review to ask whether a home bookkeeping business requires a registration. The desk will ask whether other employees work at the address and whether business-related deliveries take place.",
+    "required_fields": ["employees_on_site", "business_deliveries"]
+  },
+  "zoning": {
+    "id": "demo:zoning",
+    "title": "Example home-occupation land-use desk",
+    "summary": "The fictional land-use desk must identify the parcel before reviewing home-occupation rules. This example does not decide whether a use is allowed. Exterior signs and physical changes may require separate review.",
+    "required_fields": ["parcel_reference", "exterior_sign"]
+  }
+}

@@ -1,0 +1,5 @@
+{"event_id":"sec-001","event_ts":"2026-01-01T09:00:00Z","host_id":"demo-web-01","category":"firewall","action":"deny","source_ip":"192.0.2.11","destination_port":443}
+{"event_id":"sec-002","event_ts":"2026-01-01T09:03:00Z","host_id":"demo-api-01","category":"firewall","action":"allow","source_ip":"198.51.100.22","destination_port":443}
+{"event_id":"sec-003","event_ts":"2026-01-01T09:08:00Z","host_id":"demo-api-01","category":"firewall","action":"deny","source_ip":"203.0.113.33","destination_port":443}
+{"event_id":"sec-004","event_ts":"2026-01-01T10:00:00Z","host_id":"demo-web-01","category":"firewall","action":"deny","source_ip":"192.0.2.11","destination_port":443}
+{"event_id":"sec-005","event_ts":"2026-01-01T10:10:00Z","host_id":"demo-db-01","category":"firewall","action":"deny","source_ip":"198.51.100.44","destination_port":5432}

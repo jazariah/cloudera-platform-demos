@@ -1,0 +1,9 @@
+{"request_id": "ex-001", "event_time_ms": 1736521230000, "district": "D-01", "category": "streetlight", "source": "synthetic-intake", "synthetic": true}
+{"request_id": "ex-002", "event_time_ms": 1736521260000, "district": "D-02", "category": "streetlight", "source": "synthetic-intake", "synthetic": true}
+{"request_id": "ex-003", "event_time_ms": 1736521280000, "district": "D-01", "category": "streetlight", "source": "synthetic-intake", "synthetic": true}
+{"request_id": "ex-004", "event_time_ms": 1736521290000, "district": "D-01", "category": "other", "source": "synthetic-intake", "synthetic": true}
+{"request_id": "ex-005", "event_time_ms": 1736521300000, "district": "D-02", "category": "streetlight", "source": "synthetic-intake", "synthetic": true}
+{"request_id": "ex-006", "event_time_ms": 1736521380000, "district": "D-01", "category": "streetlight", "source": "synthetic-intake", "synthetic": true}
+{"request_id": "ex-007", "event_time_ms": 1736521440000, "district": "D-01", "category": "streetlight", "source": "synthetic-intake", "synthetic": true}
+{"request_id": "ex-008", "event_time_ms": 1736521600000, "district": "D-01", "category": "streetlight", "source": "synthetic-intake", "synthetic": true}
+{"request_id": "ex-009", "event_time_ms": 1736521810000, "district": "D-03", "category": "other", "source": "synthetic-intake", "synthetic": true}

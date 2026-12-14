@@ -1,0 +1,38 @@
+{
+  "type": "record",
+  "name": "operations_logs",
+  "namespace": "demo.telemetry",
+  "fields": [
+    {
+      "name": "log_id",
+      "type": "string"
+    },
+    {
+      "name": "event_ts",
+      "type": {
+        "type": "long",
+        "logicalType": "timestamp-millis"
+      }
+    },
+    {
+      "name": "host_id",
+      "type": "string"
+    },
+    {
+      "name": "component",
+      "type": "string"
+    },
+    {
+      "name": "level",
+      "type": "string"
+    },
+    {
+      "name": "message",
+      "type": "string"
+    },
+    {
+      "name": "environment",
+      "type": "string"
+    }
+  ]
+}

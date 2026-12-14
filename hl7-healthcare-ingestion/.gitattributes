@@ -1,0 +1,5 @@
+* text=auto
+*.py text eol=lf
+*.hl7 text eol=lf
+*.jsonl text eol=lf
+*.sql text eol=lf

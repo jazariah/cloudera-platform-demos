@@ -1,0 +1,38 @@
+{
+  "type": "record",
+  "name": "security_events",
+  "namespace": "demo.telemetry",
+  "fields": [
+    {
+      "name": "event_id",
+      "type": "string"
+    },
+    {
+      "name": "event_ts",
+      "type": {
+        "type": "long",
+        "logicalType": "timestamp-millis"
+      }
+    },
+    {
+      "name": "host_id",
+      "type": "string"
+    },
+    {
+      "name": "category",
+      "type": "string"
+    },
+    {
+      "name": "action",
+      "type": "string"
+    },
+    {
+      "name": "source_ip",
+      "type": "string"
+    },
+    {
+      "name": "destination_port",
+      "type": "int"
+    }
+  ]
+}

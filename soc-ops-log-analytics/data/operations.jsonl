@@ -1,0 +1,7 @@
+{"log_id":"ops-001","event_ts":"2026-01-01T08:55:00Z","host_id":"demo-web-01","component":"web","level":"ERROR","message":"Synthetic early upstream timeout","environment":"demo"}
+{"log_id":"ops-002","event_ts":"2026-01-01T09:04:00Z","host_id":"demo-web-01","component":"web","level":"ERROR","message":"Synthetic upstream timeout","environment":"demo"}
+{"log_id":"ops-003","event_ts":"2026-01-01T09:13:00Z","host_id":"demo-api-01","component":"api","level":"ERROR","message":"Synthetic dependency unavailable","environment":"demo"}
+{"log_id":"ops-004","event_ts":"2026-01-01T10:16:00Z","host_id":"demo-web-01","component":"web","level":"ERROR","message":"Synthetic retry budget consumed","environment":"demo"}
+{"log_id":"ops-005","event_ts":"2026-01-01T10:10:01Z","host_id":"demo-db-01","component":"database","level":"WARN","message":"Synthetic connection pool pressure","environment":"demo"}
+{"log_id":"ops-006","event_ts":"2026-01-01T10:25:00Z","host_id":"demo-db-01","component":"database","level":"ERROR","message":"Synthetic pool wait timeout","environment":"demo"}
+{"log_id":"ops-007","event_ts":"2026-01-01T10:10:40Z","host_id":"demo-batch-01","component":"batch","level":"ERROR","message":"Synthetic job failed","environment":"demo"}

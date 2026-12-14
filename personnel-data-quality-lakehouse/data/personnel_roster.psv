@@ -1,0 +1,6 @@
+employee_id|display_name|division|hire_date|contact_ref
+E-001|Person A|Operations|2020-01-15|DEMO-CONTACT-001
+E-001|Person A|Operations|2020-01-15|DEMO-CONTACT-001
+e-002|Person B|Finance|2021-06-01|DEMO-CONTACT-002
+E-003|Person C|Operations|2022-02-30|DEMO-CONTACT-003
+E-004|Person D|Technology|2024-02-29|DEMO-CONTACT-004
